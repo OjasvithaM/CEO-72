@@ -1,0 +1,88 @@
+import { Stakeholder, StakeholderId } from '../types/simulation';
+
+export const INITIAL_STAKEHOLDERS: Record<StakeholderId, Stakeholder> = {
+  investor: {
+    id: 'investor',
+    name: 'Vikramaditya Mehta',
+    role: 'Investor Representative',
+    organisation: 'Horizon India Capital (24% Equity)',
+    avatarUrl: '/src/assets/images/stakeholder_investor_rep_1796572245050.jpg',
+    personality: 'Sharp, numbers-driven, impatient with vague promises, respects disciplined capital allocation.',
+    communicationStyle: 'Crisp institutional finance language referencing EBITDA, payback periods, and competitive moats.',
+    priorities: [
+      'Operating margin recovery (+250 bps within 4 quarters)',
+      'Disciplined AI capex payback',
+      'Market share defence against quick-commerce disruptors',
+    ],
+    currentPosition: 'Pressing for rapid cost structure reform and measurable automation ROI.',
+    mainConcern: 'Indecision or open-ended manual payroll drag eroding quarterly EBITDA.',
+    trustLevel: 50,
+    previousTrustLevel: 50,
+    latestStatement:
+      'The market will not subsidise legacy retail overhead for another year. Show us a credible path to margin expansion and fulfilment speed.',
+    stance: 'cautious',
+  },
+  employee: {
+    id: 'employee',
+    name: 'Ananya Deshmukh',
+    role: 'Employee Representative',
+    organisation: 'BharatNext Workforce Council (18,400 Staff)',
+    avatarUrl: '/src/assets/images/stakeholder_employee_rep_1796572246407.jpg',
+    personality: 'Principled, empathetic, alert to tokenism, deeply knowledgeable about floor-level realities.',
+    communicationStyle: 'Direct, human-centred, grounded in frontline store and warehouse conditions.',
+    priorities: [
+      'Zero arbitrary mass layoffs during AI deployment',
+      'Funded reskilling and transparent role transitions',
+      'Fair shift workloads and humane algorithmic scheduling',
+    ],
+    currentPosition: 'Mobilising store supervisors to demand clear guardrails before automation goes live.',
+    mainConcern: 'Top-down automation mandates treating frontline employees as disposable line items.',
+    trustLevel: 52,
+    previousTrustLevel: 52,
+    latestStatement:
+      'Our associates built BharatNext across 42 cities. They will support modern tools if you invest in them—not if you replace them overnight.',
+    stance: 'cautious',
+  },
+  customer: {
+    id: 'customer',
+    name: 'Meera Nair',
+    role: 'Customer Representative',
+    organisation: 'Consumer Trust & Privacy Advisory Board',
+    avatarUrl: '/src/assets/images/stakeholder_customer_rep_1796572246532.jpg',
+    personality: 'Thoughtful, fiercely protective of shopper dignity, suspicious of dark patterns and invasive tracking.',
+    communicationStyle: 'Articulate, evidence-focused, framing business risks through customer trust and churn.',
+    priorities: [
+      'Explicit consent and data minimisation under DPDP Act principles',
+      'Warm human escalation alongside automated checkout',
+      'Consistent product availability and transparent pricing',
+    ],
+    currentPosition: 'Reviewing proposed AI loyalty and camera-analytics modules for privacy overreach.',
+    mainConcern: 'Rushed automation degrading human service quality and triggering privacy backlash.',
+    trustLevel: 56,
+    previousTrustLevel: 56,
+    latestStatement:
+      'Indian shoppers value speed, but they abandon brands the moment service feels cold or personal data feels exploited.',
+    stance: 'cautious',
+  },
+  operations: {
+    id: 'operations',
+    name: 'Rajeshwar Kulkarni',
+    role: 'Operations Director',
+    organisation: 'SVP Supply Chain & Store Systems',
+    avatarUrl: '/src/assets/images/stakeholder_operations_dir_1796572246438.jpg',
+    personality: 'Pragmatic, candid about technical debt, allergic to unrealistic timelines, fiercely loyal to execution reliability.',
+    communicationStyle: 'Operational, concrete, citing SKU latency, ERP bottlenecks, and hub uptime.',
+    priorities: [
+      'Stabilising inventory accuracy across 14 regional hubs',
+      'Realistic integration sequencing with legacy ERP systems',
+      'Avoiding store downtime during peak weekend footfall',
+    ],
+    currentPosition: 'Warning that hubs are running at 68% picking efficiency due to fragmented legacy workflows.',
+    mainConcern: 'Deploying aggressive software overnight onto unready warehouse infrastructure.',
+    trustLevel: 54,
+    previousTrustLevel: 54,
+    latestStatement:
+      'Give my teams realistic sequencing and clear priorities. An uncalibrated rollout across 320 stores at once risks locking up our fulfilment grid.',
+    stance: 'cautious',
+  },
+};

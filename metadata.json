@@ -1,0 +1,6 @@
+{
+  "name": "CEO 72 — The Living Boardroom",
+  "description": "Adaptive executive business crisis simulator for BharatNext Retail with deterministic consequence modeling, AI stakeholder boardroom, counterfactual replay, and leadership intelligence assessment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
